@@ -634,6 +634,10 @@ section {
 
 @media (min-width:1024px) {
 
+    .nav {
+        padding: 10px 25px;
+    }
+
     .nav__container {
         display: flex;
         position: static;
