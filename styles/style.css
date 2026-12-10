@@ -666,6 +666,10 @@ section {
         width: 115px;
     }
 
+    .header__presentation{
+        padding-top: 115px;
+    }
+
     .header__container {
         gap: 25px;
         padding: 20px 30px;
