@@ -18,46 +18,45 @@
   </head>
 
   <body>
-    <header class="header">
-      <nav class="nav">
-        <div class="nav__container">
-          <div class="nav__title">
-            <a class="nav__title-link" href="/">Jorge Orantes</a>
-          </div>
-          <div class="nav__menu">
-            <ul class="nav__list">
-              <li class="nav__item">
-                <a href="#inicio" class="nav__link">Inicio</a>
-              </li>
-              <li class="nav__item">
-                <a href="#about-me" class="nav__link">Sobre Mí</a>
-              </li>
-              <li class="nav__item">
-                <a href="#skills" class="nav__link">Habilidades</a>
-              </li>
-              <li class="nav__item">
-                <a href="#proyects" class="nav__link">Proyectos</a>
-              </li>
-              <li class="nav__item">
-                <a href="#contact" class="nav__link">Contacto</a>
-              </li>
-            </ul>
-            <div class="nav__icon-container">
-              <button
-                class="nav__icon-button"
-                aria-label="Abrir menú de navegación"
-              >
-                <img
-                  class="nav__icon-img"
-                  src="./assets/icons/menu-icon.svg"
-                  alt="Icono de menú desplegable"
-                />
-              </button>
-            </div>
+    <nav class="nav">
+      <div class="nav__container">
+        <div class="nav__title">
+          <a class="nav__title-link" href="/">Jorge Orantes</a>
+        </div>
+        <div class="nav__menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#inicio" class="nav__link">Inicio</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about-me" class="nav__link">Sobre Mí</a>
+            </li>
+            <li class="nav__item">
+              <a href="#skills" class="nav__link">Habilidades</a>
+            </li>
+            <li class="nav__item">
+              <a href="#proyects" class="nav__link">Proyectos</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">Contacto</a>
+            </li>
+          </ul>
+          <div class="nav__icon-container">
+            <button
+              class="nav__icon-button"
+              aria-label="Abrir menú de navegación"
+            >
+              <img
+                class="nav__icon-img"
+                src="./assets/icons/menu-icon.svg"
+                alt="Icono de menú desplegable"
+              />
+            </button>
           </div>
         </div>
-      </nav>
-
+      </div>
+    </nav>
+    <header class="header">
       <div class="header__container" id="inicio">
         <div class="header__presentation">
           <p class="presentation__greeting">Hola, soy</p>
@@ -185,7 +184,7 @@
               <div class="about__cards-container">
                 <div class="card__container">
                   <div class="card__icon">
-                    <img src="./assets/icons/knownlendge.svg" alt="" />
+                    <img src="./assets/icons/knownlendge.svg" alt="icono de aprendizaje" />
                   </div>
                   <h4 class="card__title">Aprendizaje Continuo</h4>
                   <p class="card__text">
@@ -196,7 +195,7 @@
 
                 <div class="card__container">
                   <div class="card__icon">
-                    <img src="./assets/icons/poyect.svg" alt="" />
+                    <img src="./assets/icons/poyect.svg" alt="icono de desarrollo" />
                   </div>
                   <h4 class="card__title">Proyectos Académicos</h4>
                   <p class="card__text">
@@ -207,7 +206,7 @@
 
                 <div class="card__container">
                   <div class="card__icon">
-                    <img src="./assets/icons/Create.svg" alt="" />
+                    <img src="./assets/icons/Create.svg" alt="icono de pensamiento" />
                   </div>
                   <h4 class="card__title">Pensamiento Creativo</h4>
                   <p class="card__text">
@@ -322,17 +321,14 @@
               <h3 class="card__title">BatataBit</h3>
               <p class="proyect__card-text">Aplicación web sobre venta de criptomonedas, como ejercicio frontend</p>
 
-              <div class="proyects__card-tags-container">
-                <span class="proyect__card-tag">HTML</span>
-                <span class="proyect__card-tag">CSS</span>
-                <span class="proyect__card-tag">Mobile First</span>
-                <span class="proyect__card-tag">Responsive</span>
-              </div>
-
-              <div class="card__links-container">
-                <a href="https://github.com/JDaniek/Bata-bit-frontend" class="card__link"><span class="card__link-code"></span>Código</a>
-                <a href="https://jdaniek.github.io/Bata-bit-frontend/" class="card__link"><span class="card__link-demo"></span>Demo</a>
-              </div>
+          <div class="proyects__cards">
+            <h4 class="proyect__topic">Actualmente aprendiendo:</h4>
+            <div class="proyect__card">
+              <ul class="card__list">
+                <li class="card__item">Diseño Resposnive Profesional</li>
+                <li class="card__item">UX/UI</li>
+                <li class="card__item">Manipulación del DOM</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -349,7 +345,7 @@
               <h3 class="contact__subtitle">Trabajemos Juntos</h3>
               <p class="contact__paragraph">
                 Estoy abierto a colaborar en proyectos como becario o pasante,
-                aun soy un aprendiz con mucho entusiasmo de aportar mi granito
+                soy un aprendiz con mucho entusiasmo de aportar mi granito
                 de arena.
               </p>
             </div>
@@ -379,6 +375,7 @@
                 placeholder="Su nombre"
                 class="form__input"
                 autocomplete="name"
+                required
               />
 
               <label for="e-mail">E-mail</label>
@@ -390,6 +387,7 @@
                 class="form__input"
                 autocomplete="email"
                 inputmode="email"
+                required
               />
 
               <label for="message">Mensaje</label>
@@ -398,6 +396,7 @@
                 id="message"
                 placeholder="Escriba su Mensaje"
                 class="form__input form__input--text"
+                required
               ></textarea>
               <button type="submit" class="form__button">
                 <img
